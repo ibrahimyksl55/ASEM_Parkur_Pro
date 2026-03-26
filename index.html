@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASEM Parkur Güçlendirme Rehberi</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #ff4757;
+            --secondary: #2f3542;
+            --accent: #ffa502;
+            --bg: #1e1e2f;
+            --text: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--primary), #8e44ad);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        p.subtitle { opacity: 0.9; font-style: italic; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--secondary);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 71, 87, 0.2);
+        }
+
+        .card i {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--primary);
+            font-size: 1.4rem;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            font-size: 0.95rem;
+        }
+
+        .card li { margin-bottom: 8px; }
+
+        .pro-tip {
+            background: rgba(255, 165, 2, 0.1);
+            border: 1px dashed var(--accent);
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            border-top: 1px solid #444;
+        }
+
+        .badge {
+            background: var(--primary);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1><i class="fas fa-running"></i> ASEM PARKUR GÜCÜ</h1>
+        <p class="subtitle">"Bugün yavaş olabilirsin ama her antrenman seni daha hızlı yapacak!"</p>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <i class="fas fa-dumbbell"></i>
+            <span class="badge">Bacak & Patlayıcılık</span>
+            <h3>Goblet Squat</h3>
+            <ul>
+                <li>Dambılı göğsünde sıkıca tut.</li>
+                <li>Kalçanı geri vererek sandalyeye oturur gibi çök.</li>
+                <li>Dizlerin ayak uçlarını geçmesin.</li>
+                <li><strong>Kritik:</strong> Topuklardan güç alarak yukarı PATLA!</li>
+            </ul>
+            <div class="pro-tip">Sıçrama tahtasında yükselmeni sağlar.</div>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-walking"></i>
+            <span class="badge">Denge & Lastik</span>
+            <h3>Dambıl Lunge</h3>
+            <ul>
+                <li>Dik dur, iki elinde dambıl olsun.</li>
+                <li>Büyük bir adım öne at, arka dizini yere yaklaştır.</li>
+                <li>Ön dizin 90 derece olmalı.</li>
+                <li><strong>Kritik:</strong> Gövdeni dik tut, sağa sola yalpalamama çalış.</li>
+            </ul>
+            <div class="pro-tip">Slalom ve lastik etabının anahtarıdır.</div>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-weight-hanging"></i>
+            <span class="badge">Taşıma & Kuvvet</span>
+            <h3>Farmer’s Walk</h3>
+            <ul>
+                <li>En ağır dambılları ellerine al.</li>
+                <li>Omuzları geriye at ve göğsünü kabart.</li>
+                <li>Küçük, hızlı ve kontrollü adımlarla yürü.</li>
+                <li><strong>Kritik:</strong> Omuzların düşmesine izin verme, karnını sık.</li>
+            </ul>
+            <div class="pro-tip">Ağırlık etabında kollarının bitmesini engeller.</div>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-sync-alt"></i>
+            <span class="badge">Core & Takla</span>
+            <h3>Russian Twist</h3>
+            <ul>
+                <li>Yere otur, gövdeni 45 derece geri yasla.</li>
+                <li>Ayaklarını hafifçe yerden kes.</li>
+                <li>Dambılı sağa ve sola dokundurarak dön.</li>
+                <li><strong>Kritik:</strong> Sadece kolların değil, gövden dönmeli.</li>
+            </ul>
+            <div class="pro-tip">Takladan sonra dengeyi toplamanı sağlar.</div>
+        </div>
+    </div>
+
+    <div class="card" style="margin-top: 30px; border-left-color: var(--accent);">
+        <h3 style="color: var(--accent);"><i class="fas fa-bolt"></i> Parkur Başarısı İçin Altın Kural</h3>
+        <p>Kas yapmak seni sadece güçlendirir. Parkurda hızlanmak için <strong>"Hızlı Kalkış"</strong> prensibini uygula. Ağırlığı indirirken kontrollü (2 saniye), kaldırırken ise sanki bir yay fırlıyormuş gibi en hızlı şekilde (1 saniye) hareket et.</p>
+    </div>
+
+    <footer>
+        <p>© 2024 Parkur Başarı Sistemi | "Disiplin, yeteneğin yetişemediği yerde devreye girer."</p>
+    </footer>
+</div>
+
+</body>
+</html>
